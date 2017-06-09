@@ -1,4 +1,4 @@
-# FlaskBB
+# Plugins & Themes
 
 Here you can find a list of community made themes and plugins. This list is community maintained.
 
