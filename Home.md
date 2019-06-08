@@ -7,7 +7,12 @@ There are cookiecutter templates available which should ease the development of 
 * [cookiecutter-flaskbb-theme](https://github.com/sh4nks/cookiecutter-flaskbb-theme)
 
 ## Plugins
-* None at the moment :(
+* [flaskbb-plugin-polls](https://github.com/micha030201/flaskbb-plugin-polls) - adds poll functionality, including the ability to add multiple polls to a post.
+* [flaskbb-plugin-vanity](https://github.com/micha030201/flaskbb-plugin-vanity) - adds the ability to like posts.
+* [flaskbb-plugin-nationstates](https://github.com/micha030201/flaskbb-plugin-nationstates) - adds authentication tools for the game NationStates in the forum sign up form.
+* [flaskbb-plugin-descriptive-meta-tags](https://github.com/micha030201/flaskbb-plugin-descriptive-meta-tags) - makes embeds, like the ones in Discord for example, pretty and human readable. 
+* [flaskbb-plugin-grouplist](https://github.com/micha030201/flaskbb-plugin-grouplist) - displays secondary groups in the post profiles of users.
+* [flaskbb-plugin-recent-topics](https://github.com/micha030201/flaskbb-plugin-recent-topics) - adds a recent topic page.
 
 ## Themes
 * [flaskbb-theme-redefined](https://github.com/sh4nks/flaskbb-theme-redefined): (outdated) A style based on the FluxBB2 design suggestion
