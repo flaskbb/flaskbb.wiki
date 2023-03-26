@@ -13,7 +13,9 @@ There are cookiecutter templates available which should ease the development of 
 * [flaskbb-plugin-descriptive-meta-tags](https://github.com/micha030201/flaskbb-plugin-descriptive-meta-tags) - makes embeds, like the ones in Discord for example, pretty and human readable. 
 * [flaskbb-plugin-grouplist](https://github.com/micha030201/flaskbb-plugin-grouplist) - displays secondary groups in the post profiles of users.
 * [flaskbb-plugin-recent-topics](https://github.com/micha030201/flaskbb-plugin-recent-topics) - adds a recent topic page.
-* [flaskbb-plugin-atom](https://git.sr.ht/~exelotl/flaskbb-plugin-atom) - adds an Atom feed of the latest posts.
+* [flaskbb-plugin-atom](https://git.sr.ht/~exelotl/flaskbb-plugin-atom) - adds an Atom feed of all the latest posts.
+* [flaskbb-plugin-bubsy](https://git.sr.ht/~exelotl/flaskbb-plugin-bubsy) - adds email notifications & personal atom feeds for the topics you subscribed to.
+* [flaskbb-plugin-quizcaptcha](https://git.sr.ht/~exelotl/flaskbb-plugin-quizcaptcha) - adds a simple captcha question to the registration form.
 
 ## Themes
 * [flaskbb-theme-redefined](https://github.com/sh4nks/flaskbb-theme-redefined): (outdated) A style based on the FluxBB2 design suggestion
